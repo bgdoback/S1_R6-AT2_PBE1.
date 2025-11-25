@@ -1,0 +1,237 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Rapido e Seguro
+meta:
+  id: wrk_aaa28fc52d1247b38ee3c0a67e1e510b
+  created: 1764073002810
+  modified: 1764095282318
+  description: ""
+collection:
+  - name: clientes
+    meta:
+      id: fld_121f70c0697c4c3fbf35e24662504440
+      created: 1764073014149
+      modified: 1764073014149
+      sortKey: -1764073014149
+      description: ""
+    children:
+      - url: ""
+        name: Atualizar cadastro
+        meta:
+          id: req_e9c2da24e26b43978523919bf14ea007
+          created: 1764073002864
+          modified: 1764095111959
+          isPrivate: false
+          description: ""
+          sortKey: -1764073034166
+        method: PUT
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: ""
+        name: Deletar cadastro
+        meta:
+          id: req_793d64b1ef0c4cc780eeec1a3c947bac
+          created: 1764073031142
+          modified: 1764073300929
+          isPrivate: false
+          description: ""
+          sortKey: -1764073034141
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: ""
+        name: Novo cliente
+        meta:
+          id: req_5d9226f5591b4c88a9639e6f3bc56968
+          created: 1764073039050
+          modified: 1764094986129
+          isPrivate: false
+          description: ""
+          sortKey: -1764073034191
+        method: POST
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8081/
+        name: Listar clientes
+        meta:
+          id: req_6d56cb873f744b068d9b3385d4f59a1b
+          created: 1764073225004
+          modified: 1764087637099
+          isPrivate: false
+          description: ""
+          sortKey: -1764073034391
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: pedidos
+    meta:
+      id: fld_0f46db2de57a44adb546e221b45db4f7
+      created: 1764073025070
+      modified: 1764073025070
+      sortKey: -1764073025070
+      description: ""
+    children:
+      - url: ""
+        name: Deletar pedido
+        meta:
+          id: req_1db35d8e3bd8417db72fe5dd926c13e6
+          created: 1764073042857
+          modified: 1764073186864
+          isPrivate: false
+          description: ""
+          sortKey: -1764073054241
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: ""
+        name: Atualizar pedido
+        meta:
+          id: req_bb29fc8024b5485d8bf8c1ba2c2366f6
+          created: 1764073044407
+          modified: 1764073174128
+          isPrivate: false
+          description: ""
+          sortKey: -1764073054341
+        method: PUT
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: ""
+        name: Novo pedido
+        meta:
+          id: req_215ea1886fff4e20be95f888063ef57b
+          created: 1764073046122
+          modified: 1764073193155
+          isPrivate: false
+          description: ""
+          sortKey: -1764073054441
+        method: POST
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: ""
+        name: Listar pedidos
+        meta:
+          id: req_6c076fb498924f669bd14560b15a42e1
+          created: 1764073047934
+          modified: 1764073202199
+          isPrivate: false
+          description: ""
+          sortKey: -1764073054541
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: entregas
+    meta:
+      id: fld_ed6ce221a2824ef9bf09cb93446976a2
+      created: 1764095048638
+      modified: 1764095048638
+      sortKey: -1764095048638
+      description: ""
+    children:
+      - url: ""
+        name: "Listar entregas "
+        meta:
+          id: req_e8be7b60017c42aabdb8f0339f2d5245
+          created: 1764095058231
+          modified: 1764095082158
+          isPrivate: false
+          description: ""
+          sortKey: -1764095060875
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_2585f376f0c309c3b18775a983e1a69c11f798fa
+    created: 1764073002850
+    modified: 1764073002850
+environments:
+  name: Base Environment
+  meta:
+    id: env_2585f376f0c309c3b18775a983e1a69c11f798fa
+    created: 1764073002835
+    modified: 1764073002835
+    isPrivate: false
